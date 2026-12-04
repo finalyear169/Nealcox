@@ -1,11 +1,38 @@
 // This catalog is the single source of truth for the featured release and archive.
 const musicLibrary = [
   {
-    title: 'Atomic Man',
+    title: 'The Swell',
     artist: 'Neal Coxworth',
     year: '2026',
     releaseType: 'Cover',
     featured: true,
+    artwork: 'https://i1.sndcdn.com/artworks-IDRgdPB5vlijFgrh-pSjEdg-t500x500.jpg',
+    soundcloud: 'https://soundcloud.com/anthony-neal-541671036/the-swell'
+  },
+  {
+    title: 'Miracle Drug',
+    artist: 'Neal Coxworth',
+    year: '2026',
+    releaseType: 'Cover',
+    featured: false,
+    artwork: 'https://i1.sndcdn.com/artworks-zyfp5WCxHfea3z7c-H6t4Zg-t500x500.jpg',
+    soundcloud: 'https://soundcloud.com/anthony-neal-541671036/miracle-drug'
+  },
+  {
+    title: 'Warning Sign',
+    artist: 'Neal Coxworth',
+    year: '2026',
+    releaseType: 'Cover',
+    featured: false,
+    artwork: 'https://i1.sndcdn.com/artworks-od4P2SmMZzn3nMUd-RVWEVg-t500x500.jpg',
+    soundcloud: 'https://soundcloud.com/anthony-neal-541671036/warning-sign'
+  },
+  {
+    title: 'Atomic Man',
+    artist: 'Neal Coxworth',
+    year: '2026',
+    releaseType: 'Cover',
+    featured: false,
     artwork: 'https://i1.sndcdn.com/artworks-H8lmL9zVrDbRSAk0-Rz3sTQ-t500x500.jpg',
     soundcloud: 'https://soundcloud.com/anthony-neal-541671036/atomic-man'
   },
