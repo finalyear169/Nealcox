@@ -1,11 +1,29 @@
 // This catalog is the single source of truth for the featured release and archive.
 const musicLibrary = [
   {
-    title: 'The Swell',
+    title: 'Blue Telescope',
     artist: 'Neal Coxworth',
     year: '2026',
     releaseType: 'Cover',
     featured: true,
+    artwork: 'https://i1.sndcdn.com/artworks-neYP7zmEjmuT0NbF-ZtwtgQ-t500x500.jpg',
+    soundcloud: 'https://soundcloud.com/anthony-neal-541671036/blue-telescope'
+  },
+  {
+    title: 'Glorify',
+    artist: 'Neal Coxworth',
+    year: '2026',
+    releaseType: 'Cover',
+    featured: false,
+    artwork: 'https://i1.sndcdn.com/artworks-glsViewuVctCtiSU-e34gIA-t500x500.jpg',
+    soundcloud: 'https://soundcloud.com/anthony-neal-541671036/glorify'
+  },
+  {
+    title: 'The Swell',
+    artist: 'Neal Coxworth',
+    year: '2026',
+    releaseType: 'Cover',
+    featured: false,
     artwork: 'https://i1.sndcdn.com/artworks-IDRgdPB5vlijFgrh-pSjEdg-t500x500.jpg',
     soundcloud: 'https://soundcloud.com/anthony-neal-541671036/the-swell'
   },
