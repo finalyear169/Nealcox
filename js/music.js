@@ -1,11 +1,29 @@
 // This catalog is the single source of truth for the featured release and archive.
 const musicLibrary = [
   {
-    title: 'Blue Telescope',
+    title: 'Talkin Bout A Revolution',
+    artist: 'Neal Coxworth',
+    year: '2026',
+    releaseType: 'Cover',
+    featured: false,
+    artwork: 'https://i1.sndcdn.com/artworks-JHJCGZbxtm7UODmb-5JnIgQ-t500x500.jpg',
+    soundcloud: 'https://soundcloud.com/anthony-neal-541671036/talkin-bout-a-revolution'
+  },
+  {
+    title: 'Mr Brightside',
     artist: 'Neal Coxworth',
     year: '2026',
     releaseType: 'Cover',
     featured: true,
+    artwork: 'https://i1.sndcdn.com/artworks-OmOOJKz8src7QIMq-SGwT8g-t500x500.jpg',
+    soundcloud: 'https://soundcloud.com/anthony-neal-541671036/mr-brightside'
+  },
+  {
+    title: 'Blue Telescope',
+    artist: 'Neal Coxworth',
+    year: '2026',
+    releaseType: 'Cover',
+    featured: false,
     artwork: 'https://i1.sndcdn.com/artworks-neYP7zmEjmuT0NbF-ZtwtgQ-t500x500.jpg',
     soundcloud: 'https://soundcloud.com/anthony-neal-541671036/blue-telescope'
   },
