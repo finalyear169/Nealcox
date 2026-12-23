@@ -1045,6 +1045,11 @@ body[data-page="about"] main {
   gap: 1.25rem;
 }
 
+.contact-layout--single {
+  max-width: 42rem;
+  margin-inline: auto;
+}
+
 .release-card {
   padding: 1.1rem;
 }
@@ -1572,6 +1577,10 @@ body[data-page="about"] main {
 
   .contact-layout {
     grid-template-columns: 0.9fr 1.1fr;
+  }
+
+  .contact-layout.contact-layout--single {
+    grid-template-columns: 1fr;
   }
 }
 
